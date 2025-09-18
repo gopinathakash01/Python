@@ -1,1 +1,2 @@
 "Hello, my first class on Git and Github"
+"Adding Pyhton Learning"
